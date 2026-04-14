@@ -16,8 +16,8 @@ module.exports = [
       ecmaVersion: 2021,
       sourceType: 'module',
       globals: {
-        console: 'readonly', // 👈 ДОБАВЬ вот это!
-      },
+        console: "readonly"
+      }
     },
     rules: {
       'require-jsdoc': 'off',
